@@ -1,17 +1,29 @@
 <script lang="ts">
   import BlogCard from '$lib/components/BlogCard.svelte';
+  import PageHeader from '$lib/components/PageHeader.svelte';
 
   let { data } = $props();
 </script>
 
-<section class="mx-auto max-w-6xl px-4 py-14">
-  <div class="mb-8 max-w-2xl">
-    <p class="text-sm font-semibold uppercase tracking-wide text-[#b45836]">{data.siteContent.blog.eyebrow}</p>
-    <h1 class="mt-3 text-4xl font-bold text-[#17211c]">{data.siteContent.blog.title}</h1>
+<svelte:head>
+  <title>{data.siteContent.blog.title} · {data.siteContent.brand}</title>
+</svelte:head>
+
+<div class="mx-auto max-w-6xl px-4 md:px-6">
+  <PageHeader title={data.siteContent.blog.title} stripColor="var(--line-blue)" />
+
+  <div class="on-board mt-1 bg-board">
+    <div class="hidden grid-cols-[8.5rem_1fr_auto_auto] gap-x-8 px-7 py-3 font-mono text-xs font-medium text-on-board-2 md:grid">
+      <span>Date</span><span>Write-up</span><span>Line</span><span class="w-12"></span>
+    </div>
+    {#if data.posts.length}
+      <ol>
+        {#each data.posts as post (post.id)}
+          <BlogCard {post} />
+        {/each}
+      </ol>
+    {:else}
+      <p class="border-t border-board-2 px-7 py-8 font-mono text-sm text-on-board-2">No write-ups published yet.</p>
+    {/if}
   </div>
-  <div class="grid gap-5 md:grid-cols-3">
-    {#each data.posts as post}
-      <BlogCard {post} />
-    {/each}
-  </div>
-</section>
+</div>

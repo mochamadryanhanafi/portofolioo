@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T06:06:46.321Z",
+  "title": "Design System: Developer Portfolio (public site)",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Enamel Ground",
+        "canonical": "oklch(96.3% 0.003 128.5)",
+        "purpose": "Page background.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242423",
+          "#3f403f",
+          "#5d5e5c",
+          "#7d7d7c",
+          "#9e9f9d",
+          "#c4c4c3",
+          "#eeeeee"
+        ],
+        "dark": "#0e1114"
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "purpose": "Raised surfaces on the ground: interchange strip, tickets, contact form.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ],
+        "dark": "#161a1f"
+      },
+      "board": {
+        "role": "neutral",
+        "displayName": "Sign Board",
+        "canonical": "oklch(20.7% 0.012 254.1)",
+        "purpose": "Dark signage surface: navbar, page headers, name board, departure board, terminus, footer, image wells. Stays dark in both themes.",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#222427",
+          "#3c4045",
+          "#595e64",
+          "#797e84",
+          "#9a9fa6",
+          "#c1c4c9",
+          "#edeef0"
+        ],
+        "dark": "#1c2128"
+      },
+      "board-2": {
+        "role": "neutral",
+        "displayName": "Board Seam",
+        "canonical": "oklch(27.8% 0.016 252.4)",
+        "purpose": "Rules and inset panels on a board.",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#212428",
+          "#3b4047",
+          "#575e66",
+          "#777e87",
+          "#989fa8",
+          "#c0c5ca",
+          "#edeef0"
+        ],
+        "dark": "#272d36"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(19.0% 0.009 255.6)",
+        "purpose": "Primary text and 2px structural rules on the ground.",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#222426",
+          "#3d4044",
+          "#5a5e63",
+          "#7a7e83",
+          "#9b9fa4",
+          "#c2c4c8",
+          "#eeeeef"
+        ],
+        "dark": "#edf0f2"
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "oklch(43.5% 0.018 251.4)",
+        "purpose": "Secondary text and dates on the ground.",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#212429",
+          "#3a4048",
+          "#565f68",
+          "#767e88",
+          "#969faa",
+          "#bfc5cb",
+          "#edeff0"
+        ],
+        "dark": "#a9b2bb"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule Grey",
+        "canonical": "oklch(87.5% 0.008 139.4)",
+        "purpose": "Hairlines and the unfilled route-line track.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#232423",
+          "#3e413d",
+          "#5b5f5a",
+          "#7b7e7a",
+          "#9ca09b",
+          "#c2c5c2",
+          "#eeefee"
+        ],
+        "dark": "#2b323b"
+      },
+      "on-board": {
+        "role": "neutral",
+        "displayName": "On-Board White",
+        "canonical": "oklch(97.2% 0.003 128.5)",
+        "purpose": "Primary text on boards. Theme-invariant.",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242423",
+          "#3f403f",
+          "#5d5e5c",
+          "#7d7d7c",
+          "#9e9f9d",
+          "#c4c4c3",
+          "#eeeeee"
+        ]
+      },
+      "on-board-2": {
+        "role": "neutral",
+        "displayName": "On-Board Muted",
+        "canonical": "oklch(79.1% 0.014 248.0)",
+        "purpose": "Secondary text on boards. Theme-invariant.",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#212428",
+          "#3a4046",
+          "#575f66",
+          "#777e86",
+          "#989fa7",
+          "#c0c5c9",
+          "#edeff0"
+        ]
+      },
+      "on-signal": {
+        "role": "neutral",
+        "displayName": "Signal Ink",
+        "canonical": "oklch(19.0% 0.009 255.6)",
+        "purpose": "Fixed dark text on Signal Yellow. Theme-invariant.",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#222426",
+          "#3d4044",
+          "#5a5e63",
+          "#7a7e83",
+          "#9b9fa4",
+          "#c2c4c8",
+          "#eeeeef"
+        ]
+      },
+      "line-yellow": {
+        "role": "primary",
+        "displayName": "Signal Yellow",
+        "canonical": "oklch(84.6% 0.172 85.3)",
+        "purpose": "The one action colour: primary buttons, reached nodes, active nav node, board dates, selection, dark/on-board focus.",
+        "tonalRamp": [
+          "#110a01",
+          "#381e00",
+          "#633300",
+          "#885000",
+          "#ab7100",
+          "#ce9300",
+          "#e2bf74",
+          "#f7eed9"
+        ]
+      },
+      "line-red": {
+        "role": "primary",
+        "displayName": "Line Red",
+        "canonical": "oklch(58.5% 0.221 29.2)",
+        "purpose": "House line: board strips, navbar bar, brand square, route fill, link underlines, ink-button hover, caret.",
+        "tonalRamp": [
+          "#180504",
+          "#4f0000",
+          "#8c0000",
+          "#bb0000",
+          "#e3281d",
+          "#ff5544",
+          "#ffa292",
+          "#ffe6e0"
+        ]
+      },
+      "line-blue": {
+        "role": "secondary",
+        "displayName": "Line Blue",
+        "canonical": "oklch(50.5% 0.141 249.6)",
+        "purpose": "Line ink for badges and strips; light-theme focus ring.",
+        "tonalRamp": [
+          "#040c15",
+          "#002546",
+          "#00407f",
+          "#005fa9",
+          "#2b81cd",
+          "#51a3f2",
+          "#9ac9f9",
+          "#e3f0fe"
+        ]
+      },
+      "line-green": {
+        "role": "secondary",
+        "displayName": "Line Green",
+        "canonical": "oklch(53.6% 0.146 150.6)",
+        "purpose": "Line ink for badges and strips; form success bar.",
+        "tonalRamp": [
+          "#040e06",
+          "#002e0e",
+          "#005113",
+          "#00732d",
+          "#24954d",
+          "#4eb76d",
+          "#9bd5a7",
+          "#e4f3e6"
+        ]
+      },
+      "line-purple": {
+        "role": "secondary",
+        "displayName": "Line Purple",
+        "canonical": "oklch(50.1% 0.162 323.7)",
+        "purpose": "Line ink for badges and strips.",
+        "tonalRamp": [
+          "#110712",
+          "#37113b",
+          "#62186a",
+          "#873490",
+          "#aa56b3",
+          "#ce78d7",
+          "#e4afe8",
+          "#f8e9f9"
+        ]
+      }
+    },
+    "themes": {
+      "dark": {
+        "selector": ":root[data-theme='dark']",
+        "note": "Only neutrals remap; line inks, on-board text and on-signal are theme-invariant. Focus ring becomes line-yellow.",
+        "values": {
+          "ground": "#0e1114",
+          "panel": "#161a1f",
+          "board": "#1c2128",
+          "board-2": "#272d36",
+          "ink": "#edf0f2",
+          "ink-2": "#a9b2bb",
+          "rule": "#2b323b"
+        }
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the home platform board only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Station name board (PageHeader) h1 on inner pages; 2.25rem mobile to 3.75rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Station headings on the route line; 1.875rem mobile to 2.75rem."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Project titles in project stops; 1.5rem to 2rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions in Ink Muted, 52-60ch."
+      },
+      "reading": {
+        "displayName": "Reading",
+        "purpose": "CMS long-form on detail pages, max 68ch, pre-wrap."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Overpass Mono, tabular: dates, counts, badge codes, callouts, column heads."
+      }
+    },
+    "shadows": [],
+    "focus": [
+      {
+        "name": "focus-light",
+        "value": "outline: 3px solid var(--line-blue); outline-offset: 2px",
+        "purpose": "Focus on light surfaces in light theme."
+      },
+      {
+        "name": "focus-board",
+        "value": "outline: 3px solid var(--line-yellow); outline-offset: 2px",
+        "purpose": "Focus inside .on-board surfaces and everywhere in dark theme."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-arrival",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing for every transition and arrival."
+      },
+      {
+        "name": "duration-arrival",
+        "value": "400ms",
+        "purpose": "Station node fill, terminus fill, board strip draw-in (120ms delay)."
+      },
+      {
+        "name": "duration-image",
+        "value": "500ms",
+        "purpose": "Project cover scale to 1.03 on hover."
+      },
+      {
+        "name": "route-fill",
+        "value": "scroll-linked, anchor 55% viewport",
+        "purpose": "Route line dash offset and train marker position; reduced motion renders fully filled and static."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Signal Button",
+      "kind": "button",
+      "refersTo": "button-signal",
+      "description": "The one primary action per board or form.",
+      "html": "<div style=\"background:var(--board,#14181d);padding:24px\"><a href=\"#\" class=\"ds-btn-signal\">View projects <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a></div>",
+      "css": ".ds-btn-signal{display:inline-flex;align-items:center;gap:10px;background:var(--line-yellow,#ffc20e);color:#111418;padding:16px 24px;font-family:Overpass,ui-sans-serif,system-ui,sans-serif;font-weight:800;font-size:1rem;text-decoration:none;border-radius:0;transition:background-color 400ms cubic-bezier(0.16,1,0.3,1);outline:3px solid transparent;outline-offset:2px;}.ds-btn-signal:hover{background:var(--on-board,#f5f6f4)}.ds-btn-signal:focus-visible{outline-color:var(--line-yellow,#ffc20e)}"
+    },
+    {
+      "name": "Board Outline Button",
+      "kind": "button",
+      "refersTo": "button-board-outline",
+      "description": "Secondary action on a sign board (CV, Source code).",
+      "html": "<div style=\"background:var(--board,#14181d);padding:24px\"><a href=\"#\" class=\"ds-btn-board\">CV</a></div>",
+      "css": ".ds-btn-board{display:inline-flex;align-items:center;gap:10px;background:transparent;color:var(--on-board,#f5f6f4);border:2px solid var(--on-board,#f5f6f4);padding:14px 20px;font-family:Overpass,ui-sans-serif,system-ui,sans-serif;font-weight:700;text-decoration:none;border-radius:0;transition:background-color 400ms cubic-bezier(0.16,1,0.3,1),color 400ms cubic-bezier(0.16,1,0.3,1);outline:3px solid transparent;outline-offset:2px;}.ds-btn-board:hover{background:var(--on-board,#f5f6f4);color:var(--board,#14181d)}.ds-btn-board:focus-visible{outline-color:var(--line-yellow,#ffc20e)}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action on the ground (View project); hovers to line red.",
+      "html": "<a href=\"#\" class=\"ds-btn-ink\">View project <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn-ink{display:inline-flex;align-items:center;gap:8px;background:var(--ink,#111418);color:var(--ground,#f2f3f1);padding:10px 16px;font-family:Overpass,ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:.875rem;text-decoration:none;border-radius:0;transition:background-color 400ms cubic-bezier(0.16,1,0.3,1),color 400ms cubic-bezier(0.16,1,0.3,1);outline:3px solid transparent;outline-offset:2px;}.ds-btn-ink:hover{background:var(--line-red,#e1251b);color:#fff}.ds-btn-ink:focus-visible{outline-color:var(--focus,#0067b1)}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action on the ground (Code, Demo, Contact).",
+      "html": "<a href=\"#\" class=\"ds-btn-outline\">Demo</a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--ink,#111418);border:2px solid var(--ink,#111418);padding:8px 14px;font-family:Overpass,ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:.875rem;text-decoration:none;border-radius:0;outline:3px solid transparent;outline-offset:2px;}.ds-btn-outline:hover{background:var(--ink,#111418);color:var(--ground,#f2f3f1)}.ds-btn-outline:focus-visible{outline-color:var(--focus,#0067b1)}"
+    },
+    {
+      "name": "Line Badge",
+      "kind": "chip",
+      "refersTo": "line-badge",
+      "description": "Square spot-ink block with a two-letter mono code beside the name. Colour from lineFor/lineAt.",
+      "html": "<span class=\"ds-badge\"><span class=\"ds-badge-code\" style=\"background:var(--line-red,#e1251b);color:#fff\">SV</span>SvelteKit</span> <span class=\"ds-badge\"><span class=\"ds-badge-code\" style=\"background:var(--line-yellow,#ffc20e);color:#111418\">SU</span>Supabase</span> <span class=\"ds-badge\"><span class=\"ds-badge-code\" style=\"background:var(--line-green,#00843d);color:#fff\">TC</span>Tailwind CSS</span>",
+      "css": ".ds-badge{display:inline-flex;align-items:center;gap:8px;margin-right:16px;font-family:Overpass,ui-sans-serif,system-ui,sans-serif;font-weight:600;font-size:.875rem;color:var(--ink,#111418)}.ds-badge-code{display:inline-flex;align-items:center;justify-content:center;height:32px;min-width:32px;padding:0 6px;font-family:'Overpass Mono',ui-monospace,monospace;font-weight:700;font-size:.75rem;line-height:1}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Square 2px ink field; fill brightens on focus.",
+      "html": "<label class=\"ds-label\">Email<input class=\"ds-input\" placeholder=\"you@example.com\"></label>",
+      "css": ".ds-label{display:grid;gap:8px;font-family:Overpass,ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:.875rem;color:var(--ink,#111418)}.ds-input{width:100%;border:2px solid var(--ink,#111418);background:var(--ground,#f2f3f1);color:var(--ink,#111418);padding:12px 16px;font:inherit;font-weight:400;font-size:1rem;border-radius:0;caret-color:var(--line-red,#e1251b);transition:background-color 400ms cubic-bezier(0.16,1,0.3,1);outline:3px solid transparent;outline-offset:2px;}.ds-input::placeholder{color:var(--ink-2,#4a525b)}.ds-input:focus{background:var(--panel,#fff)}.ds-input:focus-visible{outline-color:var(--focus,#0067b1)}"
+    },
+    {
+      "name": "Station Nav",
+      "kind": "nav",
+      "refersTo": "nav-board",
+      "description": "Sticky sign-board navbar: links are nodes on a thin line, current node in signal yellow, red bar beneath.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-brand\"><span class=\"ds-nav-sq\"></span>Brand</span><ol class=\"ds-nav-line\"><li><a href=\"#\" class=\"ds-nav-link is-current\"><span class=\"ds-nav-node\"></span>Home</a></li><li><a href=\"#\" class=\"ds-nav-link\"><span class=\"ds-nav-node\"></span>Projects</a></li><li><a href=\"#\" class=\"ds-nav-link\"><span class=\"ds-nav-node\"></span>Contact</a></li></ol></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--board,#14181d);color:var(--on-board,#f5f6f4);padding:12px 24px;border-bottom:4px solid var(--line-red,#e1251b);font-family:Overpass,ui-sans-serif,system-ui,sans-serif}.ds-nav-brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.125rem}.ds-nav-sq{width:20px;height:20px;background:var(--line-red,#e1251b)}.ds-nav-line{position:relative;display:flex;list-style:none;margin:0;padding:0}.ds-nav-line::before{content:'';position:absolute;left:12px;right:12px;top:.55rem;height:2px;background:rgba(180,188,196,.4)}.ds-nav-link{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:0 12px;font-size:.8rem;font-weight:600;color:var(--on-board-2,#b4bcc4);text-decoration:none;outline:3px solid transparent;outline-offset:2px;}.ds-nav-link:hover,.ds-nav-link.is-current{color:var(--on-board,#f5f6f4)}.ds-nav-link:focus-visible{outline-color:var(--line-yellow,#ffc20e)}.ds-nav-node{position:relative;z-index:1;width:12px;height:12px;border-radius:9999px;border:2px solid var(--on-board-2,#b4bcc4);background:var(--board,#14181d);box-sizing:border-box}.ds-nav-link:hover .ds-nav-node{border-color:var(--on-board,#f5f6f4)}.ds-nav-link.is-current .ds-nav-node{border-color:var(--line-yellow,#ffc20e);background:var(--line-yellow,#ffc20e)}"
+    },
+    {
+      "name": "Ticket Card",
+      "kind": "card",
+      "refersTo": "card-ticket",
+      "description": "Certificate ticket: panel, 2px ink border, issuer-ink top strip, mono date, red-underlined link.",
+      "html": "<div class=\"ds-ticket\"><span class=\"ds-ticket-strip\"></span><div class=\"ds-ticket-body\"><p class=\"ds-ticket-issuer\">Issuer name</p><h3 class=\"ds-ticket-title\">Credential title</h3><div class=\"ds-ticket-foot\"><span class=\"ds-ticket-date\">05 Jan 2024</span><a href=\"#\" class=\"ds-ticket-link\">Credential</a></div></div></div>",
+      "css": ".ds-ticket{display:flex;flex-direction:column;max-width:320px;background:var(--panel,#fff);border:2px solid var(--ink,#111418);font-family:Overpass,ui-sans-serif,system-ui,sans-serif;color:var(--ink,#111418)}.ds-ticket-strip{height:8px;background:var(--line-purple,#8e3b97)}.ds-ticket-body{padding:20px}.ds-ticket-issuer{margin:0;font-size:.875rem;font-weight:700;color:var(--ink-2,#4a525b)}.ds-ticket-title{margin:4px 0 0;font-size:1.125rem;font-weight:800;line-height:1.375}.ds-ticket-foot{display:flex;justify-content:space-between;align-items:center;padding-top:20px}.ds-ticket-date{font-family:'Overpass Mono',ui-monospace,monospace;font-size:.75rem;font-variant-numeric:tabular-nums;color:var(--ink-2,#4a525b)}.ds-ticket-link{font-size:.875rem;font-weight:700;color:inherit;text-decoration:underline;text-decoration-color:var(--line-red,#e1251b);text-decoration-thickness:2px;text-underline-offset:4px;outline:3px solid transparent;outline-offset:2px;}.ds-ticket-link:focus-visible{outline-color:var(--focus,#0067b1)}"
+    },
+    {
+      "name": "Station Name Board",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Inner-page header: dark board, line-colour strip, 900 headline, muted lead.",
+      "html": "<header class=\"ds-board\"><div class=\"ds-board-strip\"></div><div class=\"ds-board-inner\"><h1 class=\"ds-board-title\">Projects</h1><p class=\"ds-board-meta\">12 projects</p></div></header>",
+      "css": ".ds-board{background:var(--board,#14181d);color:var(--on-board,#f5f6f4);font-family:Overpass,ui-sans-serif,system-ui,sans-serif}.ds-board-strip{height:8px;background:var(--line-red,#e1251b)}.ds-board-inner{padding:40px 24px}.ds-board-title{margin:0;max-width:22ch;font-size:3rem;font-weight:900;line-height:.98;letter-spacing:-0.03em}.ds-board-meta{margin:20px 0 0;font-family:'Overpass Mono',ui-monospace,monospace;font-size:.875rem;font-variant-numeric:tabular-nums;color:var(--on-board-2,#b4bcc4)}"
+    },
+    {
+      "name": "Departure Row",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "One write-up row on the departure board: yellow mono date, bold title, Read affordance.",
+      "html": "<ol class=\"ds-dep\"><li class=\"ds-dep-row\"><span class=\"ds-dep-date\">06 Agu 2026</span><a href=\"#\" class=\"ds-dep-title\">Write-up title</a><span class=\"ds-dep-read\">Read <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></span></li></ol>",
+      "css": ".ds-dep{margin:0;padding:0;list-style:none;background:var(--board,#14181d);font-family:Overpass,ui-sans-serif,system-ui,sans-serif}.ds-dep-row{display:grid;grid-template-columns:8.5rem 1fr auto;align-items:center;gap:32px;padding:20px 28px;border-top:1px solid var(--board-2,#232930)}.ds-dep-date{font-family:'Overpass Mono',ui-monospace,monospace;font-weight:700;font-variant-numeric:tabular-nums;color:var(--line-yellow,#ffc20e)}.ds-dep-title{font-size:1.25rem;font-weight:700;color:var(--on-board,#f5f6f4);text-decoration:none;outline:3px solid transparent;outline-offset:2px;}.ds-dep-row:hover .ds-dep-title{text-decoration:underline;text-decoration-color:var(--line-yellow,#ffc20e);text-decoration-thickness:2px;text-underline-offset:4px}.ds-dep-title:focus-visible{outline-color:var(--line-yellow,#ffc20e)}.ds-dep-read{display:inline-flex;align-items:center;gap:6px;font-size:.875rem;font-weight:700;color:var(--on-board-2,#b4bcc4);transition:color 400ms cubic-bezier(0.16,1,0.3,1)}.ds-dep-row:hover .ds-dep-read{color:var(--line-yellow,#ffc20e)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Career Line",
+    "overview": "The public site is a transit line map and its platform signage. The visitor boards at the role (a dark platform board carrying the name), rides a single route line past each shipped project as a station, passes a departure board of write-ups and a rack of credential tickets, and ends at a terminus with contact and CV. Everything is flat enamel and printed sign: a cool near-white ground, near-black sign boards that stay dark in both themes, a heavy wayfinding grotesk (Overpass) and tabular mono for numbers and dates.\n\nColour is spent like a transit authority spends it: five line inks used as solid spot fields (strips, badges, node fills), never as tints, gradients or washes. Density is moderate; boards get generous padding and empty space, and the stations below them sit on a hard 2px ink rule rhythm. Motion is one grammar: a single 400ms ease-out arrival, and a route line that fills with scroll while a train marker rides it.\n\nScope: this system governs the public routes only (`/`, `/about`, `/projects`, `/projects/[slug]`, `/blog`, `/blog/[slug]`, `/certificates`, `/contact`). The admin routes (`/login`, `/admin/**`) keep their incumbent green-paper look, including the dark-mode overrides after the \"Incumbent admin palette\" comment in `src/app.css`. Do not apply this system there, and do not let those overrides leak into public components.",
+    "keyCharacteristics": [
+      "Dark sign boards (name board, page headers, navbar, departure board, terminus, footer) that stay dark in light and dark themes.",
+      "One vertical route line per long page, filled with line red by scroll; station nodes light yellow as reached.",
+      "Line badges: a square spot-ink block with a two-letter mono code beside a bold label.",
+      "Square corners everywhere; circles appear only as station and nav nodes.",
+      "No shadows, no gradients, no glass, no blur. Depth is board-on-ground contrast and 2px ink rules.",
+      "Tabular mono for every date, count and code."
+    ],
+    "rules": [
+      {
+        "name": "The Spot Ink Rule",
+        "body": "Line colours are solid fields only: strips, badge blocks, node fills, underlines, status bars. Never tint them, fade them, put them in a gradient, or use them as large page backgrounds.",
+        "section": "colors"
+      },
+      {
+        "name": "The Yellow Is The Train Rule",
+        "body": "Signal Yellow marks the single next action and \"you are here\" state. One yellow button per board or form; secondary actions use outline buttons.",
+        "section": "colors"
+      },
+      {
+        "name": "The Boards Stay Dark Rule",
+        "body": "Sign boards are dark in both themes, like real signage; never invert a board to light in light mode.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Slot Rule",
+        "body": "Every date, count and code is Overpass Mono with `tabular-nums` (`.tnum`). Never set a date in the sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Heavy Sign Rule",
+        "body": "Headings are 800-900 with negative tracking. Do not use light or regular weights for headings, and do not introduce a second display family.",
+        "section": "typography"
+      },
+      {
+        "name": "The Enamel Rule",
+        "body": "Surfaces are flat printed enamel. If something needs to stand out, give it a board, a panel with a 2px ink border, or a spot-ink strip; never a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put every page opener, the navbar, the departure board, the terminus and the footer on a dark sign board that stays dark in both themes.",
+      "Do colour categories, skills and issuers through `lineFor` / `lineAt` so the same name always rides the same line.",
+      "Do set every date, count and code in Overpass Mono with tabular numerals.",
+      "Do keep one Signal Yellow action per board or form; give secondary actions the outline treatment.",
+      "Do separate stacked content with 2px Ink rules and frame panels with 2px Ink borders.",
+      "Do use the single motion grammar: 400ms `cubic-bezier(0.16, 1, 0.3, 1)`, and let reduced motion lock everything static.",
+      "Do survive missing content: image wells fall back to board fill with a mono line code or signage, and empty lists get a ruled empty-state line."
+    ],
+    "donts": [
+      "Don't round corners on surfaces, buttons, badges, fields or images; circles are reserved for line nodes.",
+      "Don't add box shadows, gradients, glass, blur or translucent overlays.",
+      "Don't tint, fade or blend the line inks; they are solid spot fields.",
+      "Don't put Ink or a theme-flipping colour on Signal Yellow; use Signal Ink (`on-signal`).",
+      "Don't add a second route line or decorative SVG lines on a page that already has one.",
+      "Don't apply this system to `/login` or `/admin/`, and don't reuse the incumbent admin overrides in public components."
+    ]
+  }
+}

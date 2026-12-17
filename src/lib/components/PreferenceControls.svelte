@@ -3,25 +3,25 @@
   import { theme } from '$lib/stores/preferences';
 </script>
 
-<div class="flex items-center gap-2">
-  <div class="flex rounded-md border border-[#cad3c6] bg-white p-1 shadow-sm">
-    <button
-      class="focus-ring inline-flex h-8 w-8 items-center justify-center rounded-md {$theme === 'light' ? 'bg-[#e7efe5] text-[#2f6f63]' : 'text-[#526158] hover:bg-[#ecf0e8]'}"
-      type="button"
-      aria-label="Light theme"
-      title="Light theme"
-      onclick={() => theme.set('light')}
-    >
-      <Sun size={15} />
-    </button>
-    <button
-      class="focus-ring inline-flex h-8 w-8 items-center justify-center rounded-md {$theme === 'dark' ? 'bg-[#2f6f63] text-white' : 'text-[#526158] hover:bg-[#ecf0e8]'}"
-      type="button"
-      aria-label="Dark theme"
-      title="Dark theme"
-      onclick={() => theme.set('dark')}
-    >
-      <Moon size={15} />
-    </button>
-  </div>
+<div class="flex border border-on-board-2/50" role="group" aria-label="Theme">
+  <button
+    class="focus-ring inline-flex h-10 w-10 items-center justify-center transition-colors {$theme === 'light' ? 'bg-on-board text-board' : 'text-on-board-2 hover:text-on-board'}"
+    type="button"
+    aria-label="Light theme"
+    aria-pressed={$theme === 'light'}
+    title="Light theme"
+    onclick={() => theme.set('light')}
+  >
+    <Sun size={16} />
+  </button>
+  <button
+    class="focus-ring inline-flex h-10 w-10 items-center justify-center transition-colors {$theme === 'dark' ? 'bg-on-board text-board' : 'text-on-board-2 hover:text-on-board'}"
+    type="button"
+    aria-label="Dark theme"
+    aria-pressed={$theme === 'dark'}
+    title="Dark theme"
+    onclick={() => theme.set('dark')}
+  >
+    <Moon size={16} />
+  </button>
 </div>

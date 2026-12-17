@@ -1,36 +1,43 @@
 <script lang="ts">
   import { Send } from '@lucide/svelte';
+  import PageHeader from '$lib/components/PageHeader.svelte';
 
   let { data, form } = $props();
+  let c = $derived(data.siteContent.contact);
+  const field =
+    'focus-ring w-full border-2 border-ink bg-ground px-4 py-3 text-base text-ink placeholder:text-ink-2 transition-colors focus:bg-panel';
 </script>
 
-<section class="mx-auto grid max-w-6xl gap-8 px-4 py-14 md:grid-cols-[0.8fr_1.2fr]">
-  <div>
-    <p class="text-sm font-semibold uppercase tracking-wide text-[#b45836]">{data.siteContent.contact.eyebrow}</p>
-    <h1 class="mt-3 text-4xl font-bold text-[#17211c]">{data.siteContent.contact.title}</h1>
-    <p class="mt-4 leading-7 text-[#526158]">{data.siteContent.contact.body}</p>
-  </div>
-  <form method="POST" class="grid gap-4 rounded-lg border border-[#d9ded3] bg-white p-5 shadow-sm">
+<svelte:head>
+  <title>{c.title} · {data.siteContent.brand}</title>
+</svelte:head>
+
+<div class="mx-auto max-w-6xl px-4 md:px-6">
+  <PageHeader title={c.title} lead={c.body} stripColor="var(--line-yellow)" />
+
+  <form method="POST" class="mt-10 grid max-w-3xl gap-6 border-2 border-ink bg-panel p-6 md:p-10">
     {#if form?.success}
-      <p class="rounded-md bg-[#e7efe5] px-3 py-2 text-sm font-medium text-[#2f6f63]">{data.siteContent.contact.success_message}</p>
+      <p class="flex items-center gap-3 bg-line-green px-4 py-3 font-bold text-white" role="status">{c.success_message}</p>
     {/if}
     {#if form?.error}
-      <p class="rounded-md bg-[#f8e7df] px-3 py-2 text-sm font-medium text-[#9d4424]">{form.error}</p>
+      <p class="flex items-center gap-3 bg-line-red px-4 py-3 font-bold text-white" role="alert">{form.error}</p>
     {/if}
-    <label class="grid gap-2 text-sm font-medium text-[#334139]">
-      {data.siteContent.contact.name_label}
-      <input class="focus-ring rounded-md border border-[#cad3c6] px-3 py-2" name="name" required />
+    <div class="grid gap-6 md:grid-cols-2">
+      <label class="grid gap-2 text-sm font-bold">
+        {c.name_label}
+        <input class={field} name="name" autocomplete="name" required />
+      </label>
+      <label class="grid gap-2 text-sm font-bold">
+        {c.email_label}
+        <input class={field} type="email" name="email" autocomplete="email" required />
+      </label>
+    </div>
+    <label class="grid gap-2 text-sm font-bold">
+      {c.message_label}
+      <textarea class="{field} min-h-44 leading-7" name="message" required></textarea>
     </label>
-    <label class="grid gap-2 text-sm font-medium text-[#334139]">
-      {data.siteContent.contact.email_label}
-      <input class="focus-ring rounded-md border border-[#cad3c6] px-3 py-2" type="email" name="email" required />
-    </label>
-    <label class="grid gap-2 text-sm font-medium text-[#334139]">
-      {data.siteContent.contact.message_label}
-      <textarea class="focus-ring min-h-40 rounded-md border border-[#cad3c6] px-3 py-2" name="message" required></textarea>
-    </label>
-    <button class="focus-ring inline-flex w-fit items-center gap-2 rounded-md bg-[#2f6f63] px-4 py-2 font-semibold text-white hover:bg-[#265a50]">
-      <Send size={16} /> {data.siteContent.contact.send_label}
+    <button class="focus-ring inline-flex w-fit items-center gap-2.5 bg-line-yellow px-6 py-4 font-extrabold text-[#111418] transition-colors hover:bg-ink hover:text-ground">
+      <Send size={17} /> {c.send_label}
     </button>
   </form>
-</section>
+</div>

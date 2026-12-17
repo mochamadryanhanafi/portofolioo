@@ -1,17 +1,32 @@
 <script lang="ts">
+  import PageHeader from '$lib/components/PageHeader.svelte';
   import ProjectCard from '$lib/components/ProjectCard.svelte';
+  import RouteLine from '$lib/components/RouteLine.svelte';
 
   let { data } = $props();
 </script>
 
-<section class="mx-auto max-w-6xl px-4 py-14">
-  <div class="mb-8 max-w-2xl">
-    <p class="text-sm font-semibold uppercase tracking-wide text-[#b45836]">{data.siteContent.projects.eyebrow}</p>
-    <h1 class="mt-3 text-4xl font-bold text-[#17211c]">{data.siteContent.projects.title}</h1>
+<svelte:head>
+  <title>{data.siteContent.projects.title} · {data.siteContent.brand}</title>
+</svelte:head>
+
+<div class="mx-auto max-w-6xl px-4 md:px-6">
+  <PageHeader title={data.siteContent.projects.title}>
+    {#snippet meta()}
+      <span class="tnum font-mono">{data.projects.length} {data.projects.length === 1 ? 'project' : 'projects'}</span>
+    {/snippet}
+  </PageHeader>
+
+  <div class="relative pt-10 pl-[calc(var(--line-x)*2+0.75rem)] [--line-x:0.75rem] md:pt-14 md:[--line-x:2.25rem]">
+    <RouteLine />
+    {#if data.projects.length}
+      <div class="border-b-2 border-ink">
+        {#each data.projects as project (project.id)}
+          <ProjectCard {project} />
+        {/each}
+      </div>
+    {:else}
+      <p class="border-y-2 border-ink py-10 text-ink-2">No projects published yet.</p>
+    {/if}
   </div>
-  <div class="grid gap-5 md:grid-cols-2">
-    {#each data.projects as project}
-      <ProjectCard {project} />
-    {/each}
-  </div>
-</section>
+</div>

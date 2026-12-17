@@ -1,18 +1,26 @@
 <script lang="ts">
-  import { fadeUp } from '$lib/actions/fade-up';
+  import { ArrowRight } from '@lucide/svelte';
+  import LineBadge from '$lib/components/LineBadge.svelte';
+  import { formatDate } from '$lib/utils/line';
   import type { Post } from '$lib/types';
 
-  export let post: Post;
+  // One row of the departure board. Render inside <ol> on a .on-board surface.
+  let { post }: { post: Post } = $props();
 </script>
 
-<article use:fadeUp class="overflow-hidden rounded-lg border border-[#d9ded3] bg-white shadow-sm">
-  {#if post.cover_image}
-    <img class="h-44 w-full object-cover" src={post.cover_image} alt={post.title} loading="lazy" decoding="async" />
+<li class="group relative grid grid-cols-[auto_1fr] gap-x-5 gap-y-2 border-t border-board-2 px-5 py-5 md:grid-cols-[8.5rem_1fr_auto_auto] md:items-center md:gap-x-8 md:px-7">
+  <span class="tnum font-mono text-sm font-bold text-line-yellow md:text-base">{formatDate(post.created_at)}</span>
+  <h3 class="col-span-2 row-start-2 text-lg font-bold leading-snug text-on-board md:col-span-1 md:row-start-auto md:text-xl">
+    <a class="focus-ring after:absolute after:inset-0 group-hover:underline group-hover:decoration-line-yellow group-hover:decoration-2 group-hover:underline-offset-4" href={`/blog/${post.slug}`}>
+      {post.title}
+    </a>
+  </h3>
+  {#if post.category}
+    <span class="col-start-2 row-start-1 justify-self-end text-sm text-on-board-2 md:col-start-auto md:row-start-auto md:justify-self-auto">
+      <LineBadge name={post.category} size="sm" />
+    </span>
   {/if}
-  <div class="space-y-3 p-5">
-    <span class="text-xs font-semibold uppercase tracking-wide text-[#2f6f63]">{post.category}</span>
-    <h3 class="text-xl font-semibold text-[#17211c]">{post.title}</h3>
-    <p class="line-clamp-3 text-sm leading-6 text-[#526158]">{post.content}</p>
-    <a class="inline-flex text-sm font-semibold text-[#b45836]" href={`/blog/${post.slug}`}>Read write-up</a>
-  </div>
-</article>
+  <span class="hidden items-center gap-1.5 text-sm font-bold text-on-board-2 transition-colors group-hover:text-line-yellow md:inline-flex" aria-hidden="true">
+    Read <ArrowRight size={16} />
+  </span>
+</li>

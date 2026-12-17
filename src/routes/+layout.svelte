@@ -6,8 +6,10 @@
   let { children, data } = $props();
 </script>
 
-<Navbar siteContent={data.siteContent} />
-<main>
-  {@render children()}
-</main>
-<Footer siteContent={data.siteContent} />
+<div class="flex min-h-screen flex-col">
+  <Navbar siteContent={data.siteContent} />
+  <main class="flex-1">
+    {@render children()}
+  </main>
+  <Footer siteContent={data.siteContent} />
+</div>
